@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar CNPJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Buscar CNPJ</h1>
+        <form class="cnpjForm">
+            <div>
+                <label for="cnpjInput">Digite o seu CNPJ:</label>
+                <input type="text" id="cnpjInput" placeholder="EX: 00000000000191">
+            </div>
+            <div>
+                <label for="nomeEmpresa">Nome da empresa</label>
+                <input type="text" id="nomeEmpresa" placeholder="Razão Social">
+            </div>
+            <div>
+                <label for="nomeFantasia">Nome fantasia</label>
+                <input type="text" id="nomeFantasia" placeholder="Nome Fantasia">
+            </div>
+            <div>
+                <label for="tipo">Tipo</label>
+                <input type="text" id="tipo" placeholder="Matriz ou Filial">
+            </div>
+            <div>
+                <label for="dataAbertura">Data de abertura</label>
+                <input type="text" id="dataAbertura" placeholder="00/00/0000">
+            </div>
+            <div>
+                <label for="naturezaJuri">Natureza jurídica</label>
+                <input type="text" id="naturezaJuri" placeholder="Natureza Jurídica">
+            </div>
+            
+            <div id="resultado"></div>
+            <div id="botoes">
+                <button type="submit" id="btnpesquisar">Buscar</button>
+                <button type="button" id="btnlimpar">Limpar</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
